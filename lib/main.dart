@@ -73,15 +73,15 @@ class MyHomePage extends StatelessWidget {
             ),
             SizedBox(height: 16),
             Text(
-              'ชื่อ : นารีรัตน์ วังศรี ',
+              'ชื่อ : จอห์นนี่ สตาฟฟอร์ด',
               style: TextStyle(fontSize: 20)
             ),
             Text(
-              'ภูมิลำเนา : พะเยา',
+              'ภูมิลำเนา : พิษณุโลก',
               style: TextStyle(fontSize: 20)
             ),
             Text(
-              'งานอดิเรก : เล่นเกม',
+              'งานอดิเรก : เล่นเกม ฟังเพลง',
               style: TextStyle(fontSize: 20)
             ),
             Text(
@@ -89,9 +89,9 @@ class MyHomePage extends StatelessWidget {
               style: TextStyle(fontSize: 22,fontWeight :FontWeight.bold),
             ),
             SizedBox(height: 8),
-            Text('ประถม บ้านใหม่พัฒนา ปี2560'),
-            Text('มัธยมต้น ปงรัชดาภิเษก ปี2563'),
-            Text('มัธยมปลาย ปงรัชดาภิเษก ปี2566')
+            Text('ประถมศึกษา : โรงเรียนยอแซฟพิจิตร'),
+            Text('มัธยมต้น : โรงเรียนยอแซฟพิจิตร'),
+            Text('มัธยมปลาย : โรงเรียนเนินมะปรางศึกษาวิทยา')
 
           ],
         ),
